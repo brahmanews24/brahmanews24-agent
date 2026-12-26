@@ -1,82 +1,71 @@
 {
-  "last_updated": "2026-12-26T12:40:02.464037",
+  "last_updated": "2026-12-26T21:32:10.210450",
   "news": [
     {
       "id": 1,
-      "title": "Special court in Raipur grants CBI 10-day custody of accused in Mahadev betting app case",
-      "excerpt": "Agrawal was produced before special judge (CBI) Manoj Kumar Singh Thakur on transit remand. A lawyer said the CBI will take him to Delhi for interroga",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.hindustantimes.com/india-news/special-court-in-raipur-grants-cbi-10-day-custody-of-accused-in-mahadev-betting-app-case-101798287057174.html",
-      "published": "Sat, 26 Dec 2026 17:40:56 +0530",
-      "timestamp": "2026-12-26T12:40:01.907620",
-      "image_index": 1
-    },
-    {
-      "id": 2,
-      "title": "3 Days After Coimbatore Techie's Beheading, Her Head Found In Lake",
-      "excerpt": "Swathi was allegedly murdered by her boyfriend Sanjay on night of December 23.",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/india-news/coimbatore-techies-severed-head-recovered-from-lake-12515087#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 17:37:06 +0530",
-      "timestamp": "2026-12-26T12:40:01.997231",
-      "image_index": 2
-    },
-    {
-      "id": 3,
-      "title": "BITS Pilani Admission Test 2027 Registration To Open On December 28, Check Details",
-      "excerpt": "BITSAT 2027 Registration: The entrance examination is conducted in Computer-Based Test (CBT) mode.",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/education/bitsat-2027-registration-bits-pilani-to-open-application-window-on-december-28-check-details-12515106#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 17:22:37 +0530",
-      "timestamp": "2026-12-26T12:40:02.088157",
-      "image_index": 3
-    },
-    {
-      "id": 4,
-      "title": "Bihar Teacher Document Verification: 1.50 Lakh Teachers Yet To Submit Certificates",
-      "excerpt": "Around 11,000 teachers were reportedly found to have suspicious degrees.",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/education/bihar-teacher-document-verification-1-50-lakh-teachers-yet-to-submit-certificates-12515010#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 16:45:17 +0530",
-      "timestamp": "2026-12-26T12:40:02.178988",
-      "image_index": 4
-    },
-    {
-      "id": 5,
       "title": "No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor",
       "excerpt": "The Indian Air Force declined to comment on the case, citing the matter as sub judice.",
       "category": "छत्तीसगढ़",
       "category_en": "CHHATTISGARH",
       "source_link": "https://www.ndtv.com/india-news/no-bail-for-air-force-officer-jailed-for-disobeying-orders-during-op-sindoor-12514964#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 16:26:57 +0530",
-      "timestamp": "2026-12-26T12:40:02.271705",
+      "published": "Sun, 27 Dec 2026 01:49:07 +0530",
+      "timestamp": "2026-12-26T21:32:09.731562",
+      "image_index": 1
+    },
+    {
+      "id": 2,
+      "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
+      "excerpt": "BJP's Saurabh Joshi, the incumbent mayor of Chandigarh, celebrated the MC election win on Saturday.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
+      "published": "Sun, 27 Dec 2026 00:21:37 +0530",
+      "timestamp": "2026-12-26T21:32:09.815728",
+      "image_index": 2
+    },
+    {
+      "id": 3,
+      "title": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
+      "excerpt": "The accused arrested in March 2025 in connection with a fake passport and visa fraud case",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
+      "published": "Sun, 27 Dec 2026 00:14:44 +0530",
+      "timestamp": "2026-12-26T21:32:09.903865",
+      "image_index": 3
+    },
+    {
+      "id": 4,
+      "title": "Over 120 Rajasthan Government Websites Shut Over Cyberattack Threat",
+      "excerpt": "The websites have been shut for over 3 days due to a possible cyberattack threat.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289#publisher=newsstand",
+      "published": "Sat, 26 Dec 2026 23:59:33 +0530",
+      "timestamp": "2026-12-26T21:32:10.000934",
+      "image_index": 4
+    },
+    {
+      "id": 5,
+      "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
+      "excerpt": "The party announced the names through a post on its official account on X.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
+      "published": "Sat, 26 Dec 2026 23:57:10 +0530",
+      "timestamp": "2026-12-26T21:32:10.104250",
       "image_index": 5
     },
     {
       "id": 6,
-      "title": "Chandigarh Jolt For AAP Ahead Of Punjab Polls, BJP-Akali Win, Congress Gains",
-      "excerpt": "AAP has won only one ward out of 35",
+      "title": "Man, daughter drown in Wayanad river",
+      "excerpt": "",
       "category": "छत्तीसगढ़",
       "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/india-news/chandigarh-municipal-corporation-election-chandigarh-setback-for-aap-ahead-of-punjab-polls-bjp-and-congress-gain-12514253#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 15:12:32 +0530",
-      "timestamp": "2026-12-26T12:40:02.366404",
+      "source_link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+      "published": "Sun, 27 Dec 2026 02:21:06 +0530",
+      "timestamp": "2026-12-26T21:32:10.210416",
       "image_index": 6
-    },
-    {
-      "id": 7,
-      "title": "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
-      "excerpt": "The head was retrieved based on information that the suspect, Sanjay, had divulged over the phone to his mother after his arrest in Goa on Friday",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-murder-case-severed-head-of-it-employee-retrieved-from-valankulam-lake/article71858757.ece",
-      "published": "Sat, 26 Dec 2026 17:53:36 +0530",
-      "timestamp": "2026-12-26T12:40:02.464014",
-      "image_index": 7
     }
   ]
 }
