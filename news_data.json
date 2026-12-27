@@ -1,71 +1,82 @@
 {
-  "last_updated": "2026-12-26T21:32:10.210450",
+  "last_updated": "2026-12-27T04:57:24.229423",
   "news": [
     {
       "id": 1,
+      "title": "Chhattisgarh civic polls results LIVE: Counting begins for Urban Local Body polls across 17 bodies",
+      "excerpt": "Chhattisgarh civic polls election results LIVE: Counting of votes for the 17 urban local bodies in Chhattisgarh will take place on Sunday, December 27",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.hindustantimes.com/india-news/chhattisgarh-civic-polls-results-live-counting-of-votes-for-17-urban-local-bodies-on-december-27-municipal-corporation-101798339990474.html",
+      "published": "Sun, 27 Dec 2026 09:07:43 +0530",
+      "timestamp": "2026-12-27T04:57:23.863443",
+      "image_index": 1
+    },
+    {
+      "id": 2,
+      "title": "Singapore Envoy Simon Wong Tries His Hand At Deoghar's Famous Peda In Jharkhand",
+      "excerpt": "He thanked the shop owner and his family for hosting him.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/singapore-envoy-simon-wong-tries-his-hand-at-deoghars-famous-peda-in-jharkhand-12516658#publisher=newsstand",
+      "published": "Sun, 27 Dec 2026 08:15:18 +0530",
+      "timestamp": "2026-12-27T04:57:23.921643",
+      "image_index": 2
+    },
+    {
+      "id": 3,
+      "title": "9 Pilgrims Returning From Tirupati Killed In Karnataka Crash",
+      "excerpt": "Two children are critically wounded.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/9-pilgrims-returning-from-tirupati-killed-in-karnataka-crash-bengaluru-mysuru-highway-12516607#publisher=newsstand",
+      "published": "Sun, 27 Dec 2026 08:06:41 +0530",
+      "timestamp": "2026-12-27T04:57:23.980535",
+      "image_index": 3
+    },
+    {
+      "id": 4,
+      "title": "Lok Sabha Record Confirms Misa Bharti, 8 Others Cross-Voted On Delimitation Bill",
+      "excerpt": "Pappu Yadav and Rashid have maintained that they did not support the bill.",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.ndtv.com/india-news/lok-sabha-confirms-misa-bharti-pappu-yadav-9-opposition-mps-cross-voted-delimitation-bill-12516094#publisher=newsstand",
+      "published": "Sun, 27 Dec 2026 08:01:37 +0530",
+      "timestamp": "2026-12-27T04:57:24.034241",
+      "image_index": 4
+    },
+    {
+      "id": 5,
       "title": "No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor",
       "excerpt": "The Indian Air Force declined to comment on the case, citing the matter as sub judice.",
       "category": "छत्तीसगढ़",
       "category_en": "CHHATTISGARH",
       "source_link": "https://www.ndtv.com/india-news/no-bail-for-air-force-officer-jailed-for-disobeying-orders-during-op-sindoor-12514964#publisher=newsstand",
       "published": "Sun, 27 Dec 2026 01:49:07 +0530",
-      "timestamp": "2026-12-26T21:32:09.731562",
-      "image_index": 1
+      "timestamp": "2026-12-27T04:57:24.106205",
+      "image_index": 5
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Chandigarh Done, Punjab Next? What BJP's Win In Capital Says About State Polls",
       "excerpt": "BJP's Saurabh Joshi, the incumbent mayor of Chandigarh, celebrated the MC election win on Saturday.",
       "category": "छत्तीसगढ़",
       "category_en": "CHHATTISGARH",
       "source_link": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
       "published": "Sun, 27 Dec 2026 00:21:37 +0530",
-      "timestamp": "2026-12-26T21:32:09.815728",
-      "image_index": 2
-    },
-    {
-      "id": 3,
-      "title": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
-      "excerpt": "The accused arrested in March 2025 in connection with a fake passport and visa fraud case",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
-      "published": "Sun, 27 Dec 2026 00:14:44 +0530",
-      "timestamp": "2026-12-26T21:32:09.903865",
-      "image_index": 3
-    },
-    {
-      "id": 4,
-      "title": "Over 120 Rajasthan Government Websites Shut Over Cyberattack Threat",
-      "excerpt": "The websites have been shut for over 3 days due to a possible cyberattack threat.",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 23:59:33 +0530",
-      "timestamp": "2026-12-26T21:32:10.000934",
-      "image_index": 4
-    },
-    {
-      "id": 5,
-      "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
-      "excerpt": "The party announced the names through a post on its official account on X.",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
-      "published": "Sat, 26 Dec 2026 23:57:10 +0530",
-      "timestamp": "2026-12-26T21:32:10.104250",
-      "image_index": 5
-    },
-    {
-      "id": 6,
-      "title": "Man, daughter drown in Wayanad river",
-      "excerpt": "",
-      "category": "छत्तीसगढ़",
-      "category_en": "CHHATTISGARH",
-      "source_link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
-      "published": "Sun, 27 Dec 2026 02:21:06 +0530",
-      "timestamp": "2026-12-26T21:32:10.210416",
+      "timestamp": "2026-12-27T04:57:24.169334",
       "image_index": 6
+    },
+    {
+      "id": 7,
+      "title": "Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped",
+      "excerpt": "Of the 42 confirmed deaths in the December 13 explosion, 36 bodies have so far been recovered and handed over to families following DNA identification",
+      "category": "छत्तीसगढ़",
+      "category_en": "CHHATTISGARH",
+      "source_link": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
+      "published": "Sun, 27 Dec 2026 10:14:10 +0530",
+      "timestamp": "2026-12-27T04:57:24.229400",
+      "image_index": 7
     }
   ]
 }
